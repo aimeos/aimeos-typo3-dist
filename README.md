@@ -26,7 +26,7 @@ handling the checkout process and all e-mail handling for notifying the customer
 To install TYPO3 via composer, execute this at the command line
 
 ```bash
-wget https://getcomposer.org/download/latest-stable/composer.phar -O composer
+wget --compression=auto https://getcomposer.org/download/latest-stable/composer.phar -O composer
 php composer create-project "typo3/cms-base-distribution:^14.3" myshop
 ```
 
